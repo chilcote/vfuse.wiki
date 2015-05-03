@@ -87,6 +87,8 @@ You will see some fairly verbose output about what packer is doing. You can see 
 
 After several minutes of output, you will have a file named `packer_vmware-vmx_vmware.box` in the current directory.
 
+![packer_end_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/packer_end.png)
+
 ###Adding the vagrant box
 
 Now that you have a vagrant box you can use, you can add it to your local vagrant boxes by using the `box add` argument
@@ -95,6 +97,8 @@ Now that you have a vagrant box you can use, you can add it to your local vagran
 
 This process will also take several minutes.
 
+![vagrant_add_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vagrant_add_output.png)
+
 ###Launching vagrant boxes
 
 Now you can launch your vagrant box by initializing a Vagrantfile (if you don't have a custom one) and bringing it up.
@@ -102,3 +106,4 @@ Now you can launch your vagrant box by initializing a Vagrantfile (if you don't 
     vagrant init osx103
     vagrant up
 
+![vagrant_up_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vagrant_up.png)
