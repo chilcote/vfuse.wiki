@@ -16,5 +16,5 @@ Running `vfuse` does not necessarily require sudo rights, but if you don't want 
 
 The only required argument is `-i` or `--input`, which will create a virtual machine called `osx-vm.vmwarevm` in the current working directory:
 
-    sudo ./vfuse -i /path/to/OSX10.10.3_14D136.dmg
+    vfuse -i /path/to/dmg
 
