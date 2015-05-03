@@ -2,7 +2,7 @@
 
 `packer-template.json` is a stock template which can be used with [packer](https://packer.io) to create a [vagrant box](https://www.vagrantup.com) using the `vagrant-vmx` builder. To utilize a packer template, pass the `-p` or `--packer` argument with the path to `packer-template.json`, or use a [vfuse template](Templates). If you are using the `packer-template.json` file from the repo, only the `source_path` variable will be updated, otherwise a new generic `packer-template.json` file will be generated.
 
-###Requirements
+###Collateral
 
 + VMware Fusion 7.x Professional
 + OS X 10.9.5+
