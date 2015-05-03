@@ -1,0 +1,37 @@
+##Using templates
+
+Templates are simple `json` files that pre-define many of the options that are available via the command line, as well as some additional settings that may be of use for automation and version control.
+
+The template format is as follows:
+
+    {
+        "input": "/path/to/dmg",
+        "output": "/path/to/output/dir",
+        "name": "custom-name",
+        "cache": false,
+        "hw_version": 11,
+        "mem_size": 2048,
+        "disk_type": 0,
+        "bridged": false
+        "packer_template": "packer-template.json"
+    }
+
+If you are using an http resource for the source dmg and `cache` is `true`, vfuse will cache the dmg in ~/.vfuse/ and will consult that directory before downloading the dmg again.
+
+See VMware's [documentation](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1003746) for more information on the `hw_version` setting. If you are planning to use your VM with ESXi 5.5, you will want to set the `hw_version` to 10.
+
+`disk_type` is in reference to the disk types supported by VMware Fusion. Type `0` is the default, and will result in a growable virtual disk. Given that uing the `-e` or `--esx` command line argument changes `disk_type` to type `4` resulting in a preallocated ESX-type virtual disk, one could simply put `4` in a template to achieve the same result.
+
+Disk type options are as follows:
+
+    0: single growable virtual disk
+    1: growable virtual disk split in 2GB files
+    2: preallocated virtual disk
+    3: preallocated virtual disk split in 2GB files
+    4: preallocated ESX-type virtual disk
+    5: compressed disk optimized for streaming
+    6: thin provisioned virtual disk - ESX 3.x and above
+
+`bridged` defines whether the VM will be using a private (NAT) or a public (Bridged) network. Change the setting to `true` if you wish, for instance, for your VM to receive an IP from your org's dhcp server.
+
+`packer_template` will create or update a given `packer-template.json` file. If you are using the template from the repo, only the `source_path` variable will be updated, otherwise a new generic template file will be generated.
