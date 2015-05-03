@@ -36,6 +36,6 @@ After a few seconds, the VM will be loaded by the `vserv` service.
 
 ![vserv_load_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vserv_load.png)
 
-You can query `vserv` to see what VMs are currently being monitored.
+You can run `vserv.py --list` to query what VMs are currently being monitored.
 
 ![vserv_load_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vserv_list.png)
