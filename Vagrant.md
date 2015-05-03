@@ -21,13 +21,19 @@
 
 Use [CreateUserPkg](https://github.com/MagerValp/CreateUserPkg) to create a vagrant user.
 
+![CreateUserPkg_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/createuserpkg.png)
+
 Download [outset](https://github.com/chilcote/outset/releases) and modify the [outset scripts](https://github.com/chilcote/vagrant-outset) as you see fit and create a package with the included [luggage](https://github.com/unixorn/luggage) Makefile or via whichever means you prefer.
 
 Create a [package](https://github.com/chilcote/setup-resistant) to suppress the OS X Setup Assistant.
 
-Launch AutoDMG and prepare your build. 
+Launch AutoDMG and prepare your build.
+
+![AutoDMG_prep_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/autodmg_prep.png)
 
 Build your image
+
+![AutoDMG_build_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/autodmg_build.png)
 
 ###Creating the VM
 
@@ -57,6 +63,8 @@ Build your VM with `vfuse`
 
     vfuse -t vagrant.json
 
+![vfuse_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_build.png)
+
 ###Building the vagrant box with packer
 
 At this point, `packer-template.json` should have been updated by `vfuse` with the path of your VM. Now you can use packer to create the vagrant box. To help facilitate this, there are a few scripts in `packer-scripts` (forked from Tim Sutton's [osx-vm-templates scripts](https://github.com/timsutton/osx-vm-templates)) in the current working directory that packer will reference. These scripts will install VMware Tools, Apple's Command Line Tools, puppet, chef, and optionally run software update. 
@@ -67,7 +75,13 @@ Run packer with the `build` argument to pass the template:
 
     packer build ./packer-template.json
 
+VMware Fusion will launch and you will see the VM loading. You can ignore this window.
+
+![fusion_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vmware_launch.png)
+
 You will see some fairly verbose output about what packer is doing. You can see it waiting for an ssh connection and then running the scripts in `packer-scripts`.
+
+![packer_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/packer_build.png)
 
 After several minutes of output, you will have a file named `packer_vmware-vmx_vmware.box` in the current directory.
 
