@@ -16,12 +16,12 @@ In this example, I'm sharing the dmg on `localhost` and want to cache the dmg. H
         "packer_template": ""
     }
 
-    Running `vfuse` against this template will download and cache the dmg, then convert it to a VM.
+Running `vfuse` against this template will download and cache the dmg, then convert it to a VM.
 
-        vfuse -t 10.10.3.json
+    vfuse -t 10.10.3.json
 
-    ![vfuse_http_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_http.png)
+![vfuse_http_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_http.png)
 
-    Now if you list ~/.vfuse you will see the cached dmg, which vfuse will reference if you run it against this template again.
+Now if you list ~/.vfuse you will see the cached dmg, which vfuse will reference if you run it against this template again.
 
-    ![vfuse_cache_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_cache.png)
+![vfuse_cache_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_cache.png)
