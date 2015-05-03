@@ -59,9 +59,11 @@ Here's the `vagrant.json` template I used for this exercise:
         "packer_template": "packer-template.json"
     }
 
-Build your VM with `vfuse`
+Build your VM with `vfuse`.
 
     vfuse -t vagrant.json
+
+You will see output indicating progress.
 
 ![vfuse_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_build.png)
 
