@@ -2,4 +2,4 @@
 * [Introduction](Home)
 * [CLI Arguments](CLI)
 * [Using Templates](Templates)
-* [Building a Vagrant Box](Vagrant)
+* [Creating a Vagrant Box](Vagrant)
