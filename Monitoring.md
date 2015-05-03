@@ -36,9 +36,13 @@ After a few seconds, the VM will be loaded by the `vserv` service.
 
 ![vserv_load_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vserv_load.png)
 
-You can run `vserv.py --list` to query what VMs are currently being monitored.
+You can run `vserv.py --list` to query what VMs are currently being monitored.  
 
 ![vserv_load_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vserv_list.png)
+
+Any monitored VMs will automatically be re-loaded if they are inadvertently shut down. `vserv` logs to syslog so you can view the recent actions by tail-ing the system.log.
+
+    tail -f /var/log/system.log |grep vserv
 
 You can stop the VM from being monitored, and delete the VM, by running `vfuse --stop` against the Job ID. In the example above, the Job ID is `5676`.
 
