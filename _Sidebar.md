@@ -3,4 +3,5 @@
 * [CLI Arguments](CLI)
 * [Using Templates](Templates)
 * [Hosting Images Centrally](Hosting)
+* [Monitoring VMs](Monitoring)
 * [Creating a Vagrant Box](Vagrant)
