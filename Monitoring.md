@@ -40,5 +40,8 @@ You can run `vserv.py --list` to query what VMs are currently being monitored.
 
 ![vserv_load_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vserv_list.png)
 
-You can then stop the VM from being monitored, and delete the VM, by running `vfuse --stop` against the Job ID. In the example above, the Job ID is `5676`.
+You can stop the VM from being monitored, and delete the VM, by running `vfuse --stop` against the Job ID. In the example above, the Job ID is `5676`.
 
+    vfuse --stop 5676
+
+![vserv_stop_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vserv_stop.png)
