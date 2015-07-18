@@ -12,7 +12,8 @@ The template format is as follows:
         "hw_version": 11,
         "mem_size": 2048,
         "disk_type": 0,
-        "bridged": false
+        "bridged": false,
+        "enable3d": false,
         "packer_template": "packer-template.json"
     }
 
@@ -33,5 +34,7 @@ Disk type options are as follows:
     6: thin provisioned virtual disk - ESX 3.x and above
 
 `bridged` defines whether the VM will be using a private (NAT) or a public (Bridged) network. Change the setting to `true` if you wish, for instance, for your VM to receive an IP from your org's dhcp server.
+
+`enable3d` defines whether you want 3D Graphics Acceleration. Note that [VMware does not support 3D acceleration in 10.10](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2082109).
 
 `packer_template` will create or update a given `packer-template.json` file. If you are using the template from the repo, only the `source_path` variable will be updated, otherwise a new generic template file will be generated.
