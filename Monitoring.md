@@ -1,8 +1,8 @@
-##Monitoring VMs
+## Monitoring VMs
 
 `vfuse` can be used in conjunction with [vserv](https://github.com/chilcote/vserv) to monitor VMs to ensure they are running.
 
-###Installing vserv
+### Installing vserv
 
 [Create](https://github.com/chilcote/vserv/blob/master/Makefile) a `vserv` installer using [luggage](https://github.com/unixorn/luggage) or your package creation tool of choice.
 
@@ -10,7 +10,7 @@ Install `vserv` and load the LaunchAgent plist.
 
     sudo launchctl load -w /Library/LaunchAgents/com.github.vserv.monitor.plist
 
-###Loading a VM to monitor
+### Loading a VM to monitor
 
 In this example, I'm sharing the dmg on `localhost` and want to cache the dmg. Here's the template I'm using:
 
