@@ -1,4 +1,4 @@
-##Using templates
+## Using templates
 
 Templates are simple `json` files that pre-define many of the options that are available via the command line, as well as some additional settings that may be of use for automation and version control.
 
