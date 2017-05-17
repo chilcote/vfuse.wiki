@@ -1,4 +1,4 @@
-##Hosting images centrally
+## Hosting images centrally
 
 `vfuse` can interact with base images over http. If you are using a template and `cache` is `true`, vfuse will download the dmg to ~/.vfuse/ and will consult that directory before downloading the dmg again. Otherwise, it will mount the dmg over the network before doing the conversion.
 
