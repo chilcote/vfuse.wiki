@@ -1,8 +1,8 @@
-##Creating a vagrant box
+## Creating a vagrant box
 
 `packer-template.json` is a stock template which can be used with [packer](https://packer.io) to create a [vagrant box](https://www.vagrantup.com) using the `vagrant-vmx` builder. To utilize a packer template, pass the `-p` or `--packer` argument with the path to `packer-template.json`, or use a [vfuse template](Templates). If you are using the `packer-template.json` file from the repo, only the `source_path` variable will be updated, otherwise a new generic `packer-template.json` file will be generated.
 
-###Collateral
+### Collateral
 
 + VMware Fusion 7.x Professional
 + OS X 10.9.5+
@@ -15,7 +15,7 @@
 + [Outset scripts](https://github.com/chilcote/vagrant-outset)
 + [Setup Resistant](https://github.com/chilcote/setup-resistant)
 
-###Building the base image
+### Building the base image
 
 (Vagrant by default assumes that your base image contains a user named `vagrant` with ssh access and password-less sudo rights. See the [vagrant docs](https://docs.vagrantup.com/v2/boxes/base.html) for more info.)
 
@@ -35,7 +35,7 @@ Build your image
 
 ![AutoDMG_build_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/autodmg_build.png)
 
-###Creating the VM
+### Creating the VM
 
 Now that you have a never-booted base dmg, use `vfuse` to convert it to a VMware Fusion VM. First, clone the repo.
 
@@ -67,7 +67,7 @@ You will see output indicating progress.
 
 ![vfuse_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vfuse_build.png)
 
-###Building the vagrant box with packer
+### Building the vagrant box with packer
 
 At this point, `packer-template.json` should have been updated by `vfuse` with the path of your VM. Now you can use packer to create the vagrant box. To help facilitate this, there are a few scripts in `packer-scripts` (forked from Tim Sutton's [osx-vm-templates scripts](https://github.com/timsutton/osx-vm-templates)) in the current working directory that packer will reference. These scripts will install VMware Tools, Apple's Command Line Tools, puppet, chef, and optionally run software update. 
 
@@ -89,7 +89,7 @@ After several minutes of output, you will have a file named `packer_vmware-vmx_v
 
 ![packer_end_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/packer_end.png)
 
-###Adding the vagrant box
+### Adding the vagrant box
 
 Now that you have a vagrant box you can use, you can add it to your local vagrant boxes by using the `box add` argument
 
@@ -99,7 +99,7 @@ This process will also take several minutes.
 
 ![vagrant_add_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vagrant_add_output.png)
 
-###Launching vagrant boxes
+### Launching vagrant boxes
 
 Now you can launch your vagrant box by initializing a Vagrantfile (if you don't have a custom one) and bringing it up.
 
