@@ -24,11 +24,24 @@ To give your VM a custom name, use the `-n` or `--name` argument.
 
     vfuse -i /path/to/dmg -o /path/to/output/directory -n foo
 
+### Customizing VMware Hardware Version
+
+To customize the VMware Hardware Version, use the `-HW_VERSION` or `--hw-version` argument.
+
+    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --hw-version 12
+
 ### Customizing memory
 
 To customize the memory size, use the `-m` or `--mem-size` argument. Memory size is passed to the script in MBs.
 
     vfuse -i /path/to/dmg -o /path/to/output/directory -n foo -m 4096    
+
+### Customizing Serial Number
+
+To customize the Serial Number, use the `-s` or `--serial` argument.
+
+    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo -s C03LJ41LFH00   
+
 
 ### Prepping for ESXi
 
@@ -45,3 +58,9 @@ To create a pre-allocated ESX-type virtual disk, use the `-e` or `--esx`` argume
 To create or update a `packer-template.json` file (which can be used to create a vagrant box), use the `-p` or `--packer` argument.
 
     vfuse -i /path/to/dmg -o /path/to/output/directory -n foo -p packer-template.json
+
+### Customizing Hardware Model
+
+To customize the Hardware Model, use the `--hw-model` argument.
+
+    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --hw-model MacBookPro8,2   
