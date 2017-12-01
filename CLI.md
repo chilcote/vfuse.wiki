@@ -42,7 +42,7 @@ To customize the Serial Number, use the `-s` or `--serial` argument.
 
     vfuse -i /path/to/dmg -o /path/to/output/directory -n foo -s C03LJ41LFH00   
 
-The Serial Number can also be randomized. The Serial Number will be created with the letters VM followed by a string of numbers.
+The Serial Number can also be randomized. The Serial Number will be created with the letters VM followed by a randomized string of alphanumeric characters.
 
     vfuse -i /path/to/dmg -o /path/to/output/directory -n foo -s random
 
