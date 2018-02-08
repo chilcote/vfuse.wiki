@@ -19,6 +19,7 @@ The template format is as follows:
         "vnc_passwd": "",
         "hw_model": "",
         "serial_number": "",
+        "snapshot": true,
         "shared_folder": "/path/to/shared/folder",
         "packer_template": "packer-template.json"
     }
