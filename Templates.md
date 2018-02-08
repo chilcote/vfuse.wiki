@@ -20,6 +20,7 @@ The template format is as follows:
         "hw_model": "",
         "serial_number": "",
         "snapshot": true,
+        "snapshot_name": "custom-name",
         "shared_folder": "/path/to/shared/folder",
         "packer_template": "packer-template.json"
     }
