@@ -14,7 +14,7 @@
 
 Running `vfuse` does not necessarily require sudo rights, but if you don't want to be prompted in the GUI for an admin password, you will want to run it with `sudo`. (Escalated privileges is required to run the `vmware-vdiskmanager` binary, which `vfuse` uses.)
 
-The only required argument is `-i` or `--input`, which will create a virtual machine called `osx-vm.vmwarevm` in the current working directory:
+The only required argument is `-i` or `--input`, which will create a virtual machine called `macos-vm.vmwarevm` in the current working directory:
 
     vfuse -i /path/to/dmg
 
