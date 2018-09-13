@@ -23,6 +23,7 @@ The template format is as follows:
         "snapshot_name": "custom-name",
         "shared_folder": "/path/to/shared/folder",
         "packer_template": "packer-template.json"
+        "fusion_path": "/path/to/VMware Fusion.app"
     }
 
 If you are using an http resource for the source dmg and `cache` is `true`, vfuse will cache the dmg in ~/.vfuse/ and will consult that directory before downloading the dmg again.
