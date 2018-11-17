@@ -1,6 +1,6 @@
 ## What's up with Fusion 11?
 
-VMware Fusion was [released](https://docs.vmware.com/en/VMware-Fusion/11/rn/fusion-11-release-notes.html) on September 25, 2018 (with 11.0.1 [following](https://docs.vmware.com/en/VMware-Fusion/11/rn/fusion-1101-release-notes.html) on November 9, 2018). This release brought support for Windows 10 and macOS Mojave, and as such has been hotly anticipated by the community, myself included especially for the IPV6 bug fixes that were killing us in Fusion 10 and below.
+VMware Fusion 11 was [released](https://docs.vmware.com/en/VMware-Fusion/11/rn/fusion-11-release-notes.html) on September 25, 2018 (with 11.0.1 [following](https://docs.vmware.com/en/VMware-Fusion/11/rn/fusion-1101-release-notes.html) on November 9, 2018). This release brought support for Windows 10 and macOS Mojave, and as such has been hotly anticipated by the community, myself included especially for the IPV6 bug fixes that were killing us in Fusion 10 and below.
 
 When the [Tech Preview](https://blogs.vmware.com/teamfusion/2018/06/fusion-tech-preview-2018.html) was released in June, one of the first things I did was install it and add support in `vfuse` to use the new version. However, I was greeted with this sad trombone baritone of an error:
 
