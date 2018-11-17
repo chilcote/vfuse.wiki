@@ -13,17 +13,17 @@ Now, I had seen this sort of error before, and knew where to look.
 
 The damning truth about `vfuse` is that it's just a bunch of poorly written window dressing built around [two central VMware commands](https://github.com/chilcote/vfuse/blob/master/pkgroot/usr/local/vfuse/bin/vfuse#L364-L415). So when I saw the error above, I removed `vfuse` from the equation and tried out these commands directly.
 
-First I created a bootable macOS DMG with AutoDMG (https://github.com/MagerValp/AutoDMG)), then mounted the DMG with `hdiutil attach /path/to/dmg`, taking note of the device mount with `diskutil list`. For the sake of this example, assuming the device was mounted at /dev/disk2, I tried to create a VMware virtual disk backed by the partitions of the physical disk with:
+First I created a bootable macOS DMG with AutoDMG(https://github.com/MagerValp/AutoDMG), then mounted the DMG with `hdiutil attach /path/to/dmg`, taking note of the device mount with `diskutil list`. For the sake of this example, assuming the device was mounted at `/dev/disk2`, I tried to create a VMware virtual disk backed by the partitions of the physical disk with:
 
     $ sudo "/Applications/VMware Fusion.app/Contents/Library/vmware-rawdiskCreator" create /dev/disk2 fullDevice ./disk2-link lsilogic
 
-Expected result is that a link file named disk2-link.vmdk should have been created in the current directory, shown like this; however, `vmware-rawdiskCreator` exited with the error above.
+Expected result is that a link file named _disk2-link.vmdk_ should have been created in the current directory; however, `vmware-rawdiskCreator` exited with the error above.
 
 Armed with this data, I opened a ticket with VMware, and thanks to some great champions within the company (Hi @mikeroysoft and @jr!), I got some traction on a fix, and I was thrilled to discover that the bug was indeed fixed in the shipping release of Fusion 11.
 
-### Wait, If it got fixed why is it still broke? 
+### Wait. If it got fixed why is it still broke? 
 
-Unfortunately, VMware was unable to provide me a build with which to test, so while that particular bug that was reported was indeed fixed, I was unable to ascertain that _the entire process would work._
+Unfortunately, VMware was unable to provide me a build with which to test, so while that particular bug that I reported was indeed fixed, I was unable to ascertain that _the entire process would work._
 
 Remember how I just said that `vfuse` is built around _two_ commands? Well, those commands run in serial, and it was the first one that was broken and fixed via the bug report during the Tech Preview phase. I bet you can guess what happened when `vfuse` successfully ran that first command, and made its way to the second one.
 
@@ -43,11 +43,11 @@ I have a bug currently open with VMware and I'm hopeful that it will be fixed in
 
 OK. With all that background taken care of, let's talk about how you can continue to use `vfuse` alongside Fusion 11.
 
-The first, obvious suggestion is that you can simply go back to using Fusion 10. Nothing has been removed in `vfuse` to stop supporting Fusion 10. Additionally, as suggested by @emily in the macadmin slack, you could move Fusion 10 to an alternate directory (put it on the Desktop, or in /Users/Shared), and then you can install Fusion 11 into /Applications and continue to use Fusion 10 as the source for `vfuse` by declaring it in your [template](https://github.com/chilcote/vfuse/wiki/Templates) with
+The first, obvious suggestion is that you can simply go back to using Fusion 10. Nothing has been removed in `vfuse` to stop supporting Fusion 10. Additionally, as suggested by @emily in the macadmin slack, you could move Fusion 10 to an alternate directory (put it on the Desktop, or in /Users/Shared), and then you can install Fusion 11 into /Applications and continue to use Fusion 10 as the source for `vfuse` by declaring it in your [template](https://github.com/chilcote/vfuse/wiki/Templates) with:
 
     "fusion_path": "/Path/To/Wherever/You/Put/VMware Fusion.app"
 
-Done. Now you can make use of Fusion 10 to build your VMs with `vfuse`, and Fusion 11 to load them. You may get a prompt when starting up a VM that it needs to be "upgraded," and in my experience clicking OK results in a perfectly healthy bouncing baby VM.
+Done! Now you can make use of Fusion 10 to _build_ your VMs with `vfuse`, and Fusion 11 to _load_ them. You may get a prompt when starting up a VM that it needs to be "upgraded," and in my experience clicking OK results in a perfectly healthy bouncing baby VM.
 
 ### QEMU and Not U
 
@@ -67,7 +67,7 @@ Regardless of how you install it, `qemu-ing` will exist at some location, and yo
 
     $ sudo vfuse -i foo.dmg --use-qemu /path/to/wherever/you/installed/qemu-img
 
-If you don't supply a path, then `vfuse` will plug its nose and assume you installed it with `brew` and will look for it at `/usr/local/bin/qemu-img`. Additionally, you can use a template and define the path to `qemu-img` there. Here is a sanitized Mojave template I'm currently providing out for folks who have Fusion 11 installed:
+If you don't supply a path, then `vfuse` will plug its nose and assume you installed it with `brew` and look for it at `/usr/local/bin/qemu-img`. Additionally, you can use a template and define the path to `qemu-img` there. Here is a sanitized Mojave template I'm currently providing out for folks who have Fusion 11 installed:
 
     {
       "output_name": "Mojave",
