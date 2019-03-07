@@ -107,3 +107,5 @@ Now you can launch your vagrant box by initializing a Vagrantfile (if you don't 
     vagrant up
 
 ![vagrant_up_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/vagrant_up.png)
+
+If you're launching a 10.14 Mojave box, be sure to add this line to your Vagrantfile, or networking will not work: `ssh_info_public = true`
