@@ -22,7 +22,7 @@ The template format is as follows:
         "snapshot": true,
         "snapshot_name": "custom-name",
         "shared_folder": "/path/to/shared/folder",
-        "packer_template": "packer-template.json"
+        "packer_template": "packer-template.json",
         "fusion_path": "/path/to/VMware Fusion.app"
     }
 
