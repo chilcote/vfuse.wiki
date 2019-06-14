@@ -8,7 +8,7 @@
 + OS X 10.14+
 + [AutoDMG](https://github.com/magervalp/autodmg)
 + [CreateUserPkg](https://github.com/MagerValp/CreateUserPkg)
-+ [Packer](https://packer.io/downloads.html) 0.7.2+
++ [Packer](https://packer.io/downloads.html) 1.1.1+
 + [Vagrant](https://www.vagrantup.com/downloads.html) 1.7.2+
 + [Vagrant VMware Provider](https://www.vagrantup.com/vmware) (purchase required)
 + [Outset](https://github.com/chilcote/outset/releases)
