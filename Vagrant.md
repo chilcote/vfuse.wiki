@@ -19,7 +19,7 @@
 
 (Vagrant by default assumes that your base image contains a user named `vagrant` with ssh access and password-less sudo rights. See the [vagrant docs](https://docs.vagrantup.com/v2/boxes/base.html) for more info.)
 
-Use [CreateUserPkg](https://github.com/MagerValp/CreateUserPkg) to create a vagrant user.
+Use [pycreateuserpkg](https://github.com/gregneagle/pycreateuserpkg) or [MacUserGenerator](https://github.com/ninxsoft/MacUserGenerator) to create a vagrant user.
 
 ![CreateUserPkg_screenshot](https://raw.githubusercontent.com/wiki/chilcote/vfuse/images/createuserpkg.png)
 
