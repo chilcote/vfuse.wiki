@@ -4,11 +4,12 @@
 
 ### Requirements
 
-+ VMware Fusion 7.x Professional
-+ OS X 10.9.5+ (compatible with 10.10)
-+ A never-booted image created with your [favorite](https://github.com/chilcote/stew) [image creation tool](https://github.com/magervalp/autodmg).
-+ (optional) [Packer](https://packer.io) 0.7.2 (or above) for building a vagrant box.
-+ (optional) [vserv](https://github.com/chilcote/vserv) for monitoring virtual machines.
++ VMware Fusion 11.x Professional or above
++ OS X 10.14+
++ A never-booted image created with [AutoDMG](https://github.com/magervalp/autodmg).
++ (optional) [Packer](https://packer.io) 1.1.1 (or above) for building a vagrant box.
++ (optional) [qemu-img](https://en.wikibooks.org/wiki/QEMU/Installing_QEMU)
+
 
 ### Basic usage
 
