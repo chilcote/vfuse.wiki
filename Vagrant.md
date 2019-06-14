@@ -4,8 +4,8 @@
 
 ### Collateral
 
-+ VMware Fusion 7.x Professional
-+ OS X 10.9.5+
++ VMware Fusion 11.x Professional or above
++ OS X 10.14+
 + [AutoDMG](https://github.com/magervalp/autodmg)
 + [CreateUserPkg](https://github.com/MagerValp/CreateUserPkg)
 + [Packer](https://packer.io/downloads.html) 0.7.2+
