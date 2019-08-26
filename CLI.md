@@ -68,6 +68,16 @@ To customize the Hardware Model, use the `--hw-model` argument.
 
     vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --hw-model MacBookPro8,2   
 
+### Creating initial snapshot
+
+To create an initial snapshot of the virtual machine.
+
+    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --snapshot
+
+If you want to give the initial snapshot a predetermined name, use the `--snapshot-name` flag in tandem with `--snapshot`.
+
+    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --snapshot --snapshot-name foo_initial_snapshot
+
 ### Using `qemu-img`
 
 Instead of using the Fusion CLI tools, you have the option to use the `--qemu-img` flag for converting the input DMG file. When using this, it assumes you already have [`qemu-img`](https://qemu.org/download/#macos) installed (Note: Use this flag for experimental support of Catalina since Fusion 11's tools don't seem to recognize the Catalina dmg):
