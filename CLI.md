@@ -72,4 +72,4 @@ To customize the Hardware Model, use the `--hw-model` argument.
 
 Instead of using the Fusion CLI tools, you have the option to use the `--qemu-img` flag for converting the input DMG file. When using this, it assumes you already have [`qemu-img`](https://qemu.org/download/#macos) installed (Note: Use this flag for experimental support of Catalina since Fusion 11's tools don't seem to recognize the Catalina dmg):
 
-    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --qemu-img path/to/qemu-img
+    vfuse -i /path/to/dmg -o /path/to/output/directory -n foo --use-qemu path/to/qemu-img
