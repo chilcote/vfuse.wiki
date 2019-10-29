@@ -1,7 +1,5 @@
 ### QEMU
 
-Note that using VMware tools with `vfuse` is [broken at this time](https://github.com/chilcote/vfuse/wiki/Fusion11.5). Fortunately, you can use `qemu-img` to create your VMs.
-
 QEMU is a is a [free and open-source emulator that performs hardware virtualization](https://en.wikipedia.org/wiki/QEMU), while `qemu-img` is its corresponding disk image utility. Adding support for `qemu-img` was suggested by @tvsutton way back in [Feburary 2016](https://github.com/chilcote/vfuse/issues/24).
 
 First, you need to install `qemu-img`. I recommend either [homebrew](https://brew.sh/)
