@@ -4,13 +4,13 @@ QEMU is a is a [free and open-source emulator that performs hardware virtualizat
 
 First, you need to install `qemu-img`. I recommend either [homebrew](https://brew.sh/)
 
-    $ brew install qemu-img
+    $ brew install qemu
 
 or [macports](https://www.macports.org/):
 
     $ sudo port install qemu
 
-Regardless of how you install it, `qemu-ing` will exist at some location, and you can instruct `vfuse` to use it by passing the `--use-qemu` flag:
+Regardless of how you install it, `qemu-img` will exist at some location, and you can instruct `vfuse` to use it by passing the `--use-qemu` flag:
 
     $ sudo vfuse -i /path/to/your.dmg --use-qemu=/path/to/wherever/you/installed/qemu-img
 
